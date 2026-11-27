@@ -1,0 +1,6 @@
+{
+  "name": "CODEBUDDY",
+  "description": "Learn. Understand. Practise. Improve. An interactive AI-powered programming education platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
